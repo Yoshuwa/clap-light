@@ -1,0 +1,22 @@
+appId: com.claplight.app
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Turn sound into light."
+- tapOn:
+    id: "preset-soft"
+- assertVisible: "Last clap peak: 20%"
+- tapOn:
+    id: "clear-light"
+- tapOn:
+    id: "preset-medium"
+- assertVisible: "Last clap peak: 55%"
+- tapOn:
+    id: "clear-light"
+- tapOn:
+    id: "preset-loud"
+- assertVisible: "Last clap peak: 100%"
+- tapOn:
+    id: "mode-hold"
+- tapOn:
+    id: "clear-light"

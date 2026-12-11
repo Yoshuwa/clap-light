@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Clap Light",
+    "slug": "clap-light",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "clap-light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.claplight.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+      ,"package": "com.claplight.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "react-native-audio-api",
+        {
+          "iosMicrophonePermission": "Clap Light uses your microphone to react to claps. Audio stays on your device.",
+          "iosBackgroundMode": false,
+          "androidPermissions": ["android.permission.RECORD_AUDIO"],
+          "androidForegroundService": false,
+          "androidFSTypes": [],
+          "enableFFmpeg": false
+        }
+      ]
+    ]
+  }
+}
